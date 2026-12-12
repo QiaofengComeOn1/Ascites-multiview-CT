@@ -1,0 +1,15 @@
+# Only reviewed source, tests and documentation belong here.
+*
+!/.gitignore
+!/README.md
+!/pyproject.toml
+!/docs/
+!/docs/INPUTS.md
+!/docs/WORKFLOW.md
+!/src/
+!/src/ascites_ct/
+!/src/ascites_ct/*.py
+!/src/ascites_ct/profiles.json
+!/src/ascites_ct/training.json
+!/tests/
+!/tests/test_*.py

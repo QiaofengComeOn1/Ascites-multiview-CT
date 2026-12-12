@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ascites-multiview-ct"
+version = "0.2.0"
+description = "Multi-view CT classification of ascites and tumour origin"
+requires-python = ">=3.11,<3.12"
+readme = "README.md"
+dependencies = [
+    "numpy==1.26.4", "pandas==2.3.1", "openpyxl==3.1.5",
+    "scikit-learn==1.6.1", "scipy==1.16.0"
+]
+
+[project.optional-dependencies]
+imaging = [
+    "torch==2.8.0", "torchvision==0.23.0", "nibabel==5.3.2",
+    "pillow==11.3.0", "monai==1.5.1"
+]
+transformers = ["timm==1.0.19"]
+
+[project.scripts]
+ascites-ct = "ascites_ct.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ascites_ct = ["profiles.json", "training.json"]
