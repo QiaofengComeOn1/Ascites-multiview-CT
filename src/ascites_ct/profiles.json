@@ -1,0 +1,14 @@
+{
+  "m1": {
+    "backbone": "densenet161",
+    "slices": 6,
+    "classes": ["benign", "malignant"],
+    "reported_threshold": 0.01996,
+    "entropy_cutoff": 0.20
+  },
+  "m2": {
+    "backbone": "resnet152",
+    "slices": 16,
+    "classes": ["digestive", "gynaecological", "extra-abdominopelvic metastatic", "other"]
+  }
+}

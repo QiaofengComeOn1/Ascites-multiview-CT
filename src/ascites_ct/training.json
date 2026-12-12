@@ -1,0 +1,25 @@
+{
+  "seed": 999999,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.00001,
+  "epochs": 100,
+  "batch_size": 8,
+  "patience": 10,
+  "dropout": 0.5,
+  "scheduler": {
+    "mode": "max",
+    "factor": 0.5,
+    "patience": 3,
+    "threshold": 0.0,
+    "min_lr": 0.000001
+  },
+  "augmentation": {
+    "rotation": {"probability": 0.5, "degrees": 10.0},
+    "flip": {"probability": 0.5},
+    "crop": {"probability": 0.5, "min_side_fraction": 0.90},
+    "scale": {"probability": 0.5, "range": [0.95, 1.05]},
+    "intensity": {"probability": 0.5, "gain": [0.90, 1.10], "max_shift": 0.10},
+    "noise": {"probability": 0.5, "std": 0.03}
+  }
+}
